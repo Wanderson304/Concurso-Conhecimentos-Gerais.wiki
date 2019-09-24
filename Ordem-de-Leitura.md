@@ -1,5 +1,5 @@
 
-**Ordem de Leitura**
+**Ordem de Leitura ABIN**
 
 **Volume I**
 
@@ -36,6 +36,11 @@
 - Direito Internacional Público <br>
 
 - Direito Penal <br>
+
+
+**Ordem de Leitura POLICIA FEDERAL**
+
+**Ordem de Leitura BACEN**
 
 
 
