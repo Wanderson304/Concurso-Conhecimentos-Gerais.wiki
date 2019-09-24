@@ -15,5 +15,5 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 
 - ABIN: Oficial de Inteligência - Área 1 <br>
 - POLICIA FEDERAL: Agente de Polícia Federal<br>
-- BACEN: Analista Área 02 - Suporte Infraestrutura e TI <br>
+- BACEN: Analista Área 02 - Suporte Infraestrutura e Tecnologia da Informão <br>
 
