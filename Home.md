@@ -13,7 +13,7 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 
 **Cargos de Interesse** <br>
 
-- POLICIA CIVIL: Perito Criminal (Veja qual a Area de informatica <br>
+- POLICIA CIVIL: Perito Criminal Área informatica <br>
 - ABIN: Oficial de Inteligência - Área 1 <br>
 - POLICIA FEDERAL: Agente de Polícia Federal<br>
 - BACEN: Analista Área 02 - Suporte Infraestrutura e Tecnologia da Informação <br>
