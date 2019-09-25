@@ -1,6 +1,6 @@
 **Ordem de Leitura**
 
-Siga o conteúdo cronologicamente. As matérias semelhantes entre os cargos pretendido foram removidas.
+Siga o conteúdo cronologicamente. As matérias semelhantes entre os cargos pretendidos foram removidas.
 
 **Ordem de Leitura ABIN**
 
