@@ -7,13 +7,13 @@ Siga o conteúdo cronologicamente. As matérias semelhantes entre os cargos pret
 **Volume I**
 
 Língua Portuguesa <br>
+Língua Inglesa <br>
+Língua Espanhola <br>
 Atividade de Inteligência <br>
 Legislação de Interesse da Atividade de Inteligência <br>
 Legislação Correlata <br>
 Direito Administrativo <br>
 Direito Constitucional <br>
-Língua Inglesa <br>
-Língua Espanhola <br>
 Raciocínio Lógico <br>
 
 **Volume II**
