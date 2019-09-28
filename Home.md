@@ -3,6 +3,10 @@
 
 Página com links e conteúdos de estudos para concursos públicos.
 
+**Canais de concurso**
+
+[Editora Atualizar](https://www.youtube.com/user/editoraatualizar/playlists) <br>
+
 **Apostilas** <br>
 
 [BACEN - Apostila Base](https://www.peconcursos.com.br/Apostila-Banco-Central-BACEN-Analista-Area-02-Suporte-Infraestrutura-e-TI/prod-1582864/)
