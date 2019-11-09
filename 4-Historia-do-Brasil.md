@@ -4,6 +4,8 @@
 [Brasil Império](https://www.youtube.com/watch?v=xC8Cou-o3OM&list=PLPNLvl90MqKSopW7aPEEDaZD_aJ4GfWaM) - OK<br>
 [Brasil República](https://www.youtube.com/watch?v=9FQQmWBJdUg&list=PLPNLvl90MqKTdRJtdPubO4GV5uXaJkpb0) <br>
 [Ditadura Militar]() <br>
+[História do Brasil curso completo](https://www.youtube.com/watch?v=MmOBpvvWFXc) <br>
+[História do Brasil para concurso](https://www.youtube.com/watch?v=C6wcmzcCO7Q&list=PLbIELOEp0G94GP2cBhKjiUcC4MGoTiGLF) <br>
 
 **Artigos**
 
