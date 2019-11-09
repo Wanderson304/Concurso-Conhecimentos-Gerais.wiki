@@ -6,6 +6,7 @@
 [Ditadura Militar]() <br>
 [História do Brasil curso completo](https://www.youtube.com/watch?v=MmOBpvvWFXc) <br>
 [História do Brasil para concurso](https://www.youtube.com/watch?v=C6wcmzcCO7Q&list=PLbIELOEp0G94GP2cBhKjiUcC4MGoTiGLF) <br>
+[Geografia e História](https://www.youtube.com/watch?v=2HR3QO54Omw) <br>
 
 **Artigos**
 
