@@ -21,5 +21,6 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 - ABIN: Oficial de Inteligência - Área 1 <br>
 - POLÍCIA CIVIL: Perito Criminal Área informática <br>
 - POLÍCIA FEDERAL: Agente de Polícia Federal <br>
+- POLÍCIA FEDERAL: Inscrição <br>
 - BACEN: Analista do Banco Central do Brasil <br>
 
