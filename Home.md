@@ -3,6 +3,13 @@
 
 Página com links e conteúdos de estudos para concursos públicos.
 
+**Obs:**
+
+- Realizar intensivo **Português** <br>
+- Realizar intensivo **redação**<br>
+- Realizar intensivo **Matemática** <br>
+- Realizar intensivo **Lógica para concurso** <br>
+
 **Canais de concurso**
 
 [Editora Atualizar](https://www.youtube.com/user/editoraatualizar/playlists) <br>
