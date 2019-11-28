@@ -6,7 +6,7 @@ Página com links e conteúdos de estudos para concursos públicos.
 **Obs:**
 
 - Realizar intensivo **Português** <br>
-- Realizar intensivo **redação**<br>
+- Realizar intensivo **Redação**<br>
 - Realizar intensivo **Matemática** <br>
 - Realizar intensivo **Lógica para concurso** <br>
 
