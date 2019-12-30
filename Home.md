@@ -7,9 +7,9 @@ Concursos previstos para 2020 [Veja Aqui](https://blog.grancursosonline.com.br/c
 
 **Obs:**
 
+- Realizar intensivo **Matemática** <br>
 - Realizar intensivo **Português** <br>
 - Realizar intensivo **Redação**<br>
-- Realizar intensivo **Matemática** <br>
 - Realizar intensivo **Lógica para concurso** <br>
 
 **Canais de concurso**
