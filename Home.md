@@ -27,7 +27,6 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 **Cargos de Interesse** <br>
 
 - BACEN: Analista Área 02 - Suporte Infraestrutura e Tecnologia da Informação <br>
-- POLÍCIA CIVIL: Perito Criminal Área informática <br>
 - ABIN: Oficial de Inteligência - Área 1 <br>
 - POLÍCIA FEDERAL: Agente de Polícia Federal <br>
 
