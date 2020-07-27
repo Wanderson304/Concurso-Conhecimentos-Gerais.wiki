@@ -15,4 +15,11 @@ Princípios da Administração Pública: [LIMPE](https://www.qconcursos.com/arti
 **P**-ublicidade <br>
 **E**-ficiência <br>
 
+Princípio da Publicidade <br>
+
+[CF/88 - Art. 37, Caput - Parte V (Princípio da Publicidade)](http://www.adpmnet.com.br/index.php?option=com_content&view=article&id=80:principio-da-publicidade&catid=12&Itemid=329) <br> <br>
+
+
+
+
 
