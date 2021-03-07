@@ -3,7 +3,7 @@
 
 **Cursos**
 
-[Curso Direito Administrativo](https://www.youtube.com/watch?v=dBlmQW8uvcE&list=PLbQeIXJbBuGIaA2PdmfyjrIUqhZtDVL2E) - Aula 26 - OK <br>
+[Curso Direito Administrativo](https://www.youtube.com/watch?v=dBlmQW8uvcE&list=PLbQeIXJbBuGIaA2PdmfyjrIUqhZtDVL2E) - Aula 27 - OK <br>
 
 **Anotações de aulas**
 
