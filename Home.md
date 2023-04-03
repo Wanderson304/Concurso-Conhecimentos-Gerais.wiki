@@ -16,6 +16,7 @@ Concursos de TI previstos para 2020 [Veja Aqui!](https://blog.grancursosonline.c
 **Canais de concurso**
 
 [Editora Atualizar](https://www.youtube.com/user/editoraatualizar/playlists) <br>
+[Pro Militar](https://www.youtube.com/@ProMilitares) <br>
 
 **Apostilas** <br>
 
