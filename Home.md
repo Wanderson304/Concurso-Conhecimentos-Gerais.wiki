@@ -32,4 +32,7 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 - ABIN: Oficial de Inteligência - Área 1 <br>
 - POLÍCIA FEDERAL: Agente de Polícia Federal <br>
 
+**Maratonas**
 
+[Maratona BACEM](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais-BACEN/wiki/Treinamento) <br>
+[Maratona Policia Federal](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais-PF/wiki/Treinamento) <br>
