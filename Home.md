@@ -36,7 +36,3 @@ Após estudar todo o material comprar um curso na AlfaCon de acordo com o concur
 
 [Maratona BACEM](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais-BACEN/wiki/Treinamento) <br>
 [Maratona Policia Federal](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais-PF/wiki/Treinamento) <br>
-
-**Conversação**
-
-
