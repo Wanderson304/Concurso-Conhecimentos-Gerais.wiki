@@ -11,6 +11,10 @@
 [DIREITO ADMINISTRATIVO PARA CONCURSOS 2024 - Aula 1/2 - AlfaCon](https://www.youtube.com/watch?v=hDRIv5modxY) <br>
 [DIREITO ADMINISTRATIVO PARA CONCURSOS 2024 - Aula 1/2 - AlfaCon](https://www.youtube.com/watch?v=q8jk6i6tgKw) <br>
 
+[CORREÇÃO SIMULADO TSE - DIREITO ADMINISTRATIVO](https://www.youtube.com/watch?v=ywsy3NKxa6o) <br>
+[DIREITO ADMINISTRATIVO - Correção 2° Simulado TSE](https://www.youtube.com/watch?v=zkakTsNrOko) <br>
+[DIREITO ADMINISTRATIVO - REVISÃO GERAL - TSE (Correção 3° Simulado)](https://www.youtube.com/watch?v=JlHm5XdN3eU) <br>
+
 [[Obs]] - Faça simulados dessa matéria
 
 [[O conteúdo abaixo pode ser ignorado]]
