@@ -8,7 +8,8 @@ Página com links e conteúdos de estudos para concursos públicos.
 Lista Concursos geral para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
 Lista de Concursos de TI previstos para 2025 [Veja aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
 Lista de Concursos de Controles Interno previstos para 2025 [Veja aqui](https://blog.grancursosonline.com.br/concursos-2025/#controle) <br>
-Lista de Concursos de Administrativos previstos para 2025 [Veja aqui](https://blog.grancursosonline.com.br/concursos-2025/#administrativa) <br>
+Lista de Concursos Administrativos previstos para 2025 [Veja aqui](https://blog.grancursosonline.com.br/concursos-2025/#administrativa) <br>
+Lista de Concursos de Gestão Pública previstos para 2025 [Veja aqui](https://blog.grancursosonline.com.br/concursos-gestao-publica/) - [[Neiline]]<br>
 
 [[Cargos de Interesse]]
 
@@ -18,8 +19,10 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 
 [[Concursos de Interesse]]
 
-[Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) <br>
-[Auditor de Controle Externo TEC MA](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) <br>
+[Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) - Nacional<br>
+[Auditor de Controle Externo TEC MA](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) - Maranhã<br>
+[Analista em Tecnologia da Informação e Comunicação](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhã<br>
+[Especialista em Políticas Públicas e Gestão Governamental](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhã (Neilane) <br>
 
 **Trilhas de conhecimento**
 
