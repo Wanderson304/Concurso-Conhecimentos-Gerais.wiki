@@ -5,3 +5,5 @@
 [DIREITO CONSTITUCIONAL PARA CONCURSOS 2022 - AULA 3/3 - AlfaCon](https://www.youtube.com/watch?v=qIj9TVfRNPQ) <br>
 [Concurso PCMG DELTA - Maratona de Direito Constitucional](https://www.youtube.com/watch?v=ptd6RXPuWsA) <br>
 
+[[Obs]] - Faça simulados dessa matéria
+
