@@ -20,9 +20,9 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 [[Concursos de Interesse]]
 
 [Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) - Nacional<br>
-[Auditor de Controle Externo TEC MA](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) - Maranhã<br>
-[Analista em Tecnologia da Informação e Comunicação](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhã<br>
-[Especialista em Políticas Públicas e Gestão Governamental](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhã (Neilane) <br>
+[Auditor de Controle Externo TEC MA](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) - Maranhão<br>
+[Analista em Tecnologia da Informação e Comunicação](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhão<br>
+[Especialista em Gestão Pública](https://blog.grancursosonline.com.br/concurso-seplan-ma/) - Maranhão (Neilane) <br>
 
 **Trilhas de conhecimento**
 
