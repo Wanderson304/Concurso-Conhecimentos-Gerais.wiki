@@ -3,8 +3,17 @@
 
 Página com links e conteúdos de estudos para concursos públicos.
 
-Concursos previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
-Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
+**Concursos previstos**
+
+Informações de Concursos previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
+Informações de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
+
+PF - Area Administrativa - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concurso-policia-federal/)<br>
+INSS - Area Administrativa - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concurso-inss/)<br>
+
+CGU OU MPU - Analista de Controles Internos / Auditor de Controle Interno - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
+CEFAZ - SP - Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) - [[Esse curso tem em vários estados]] <br>
+Analista de Planejamento e Desenvolvimento Organizacional - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
 **Obs:**
 
