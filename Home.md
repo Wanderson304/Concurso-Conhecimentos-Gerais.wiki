@@ -14,7 +14,7 @@ Lista de Concursos de Gestão Pública previstos para 2025 [Veja aqui](https://b
 [[Cargos de Interesse]]
 
 Analista de Controles Internos [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
-Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) <br>
+Auditor Fiscal - [Clique aqui para ver mais detalhes](https://www.tecconcursos.com.br/blog/noticias/concursos-fiscais-2025/) <br>
 Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
 [[Concursos de Interesse]]
