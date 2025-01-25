@@ -22,7 +22,7 @@ Analista de Planejamento e Desenvolvimento Organizacional - [Clique Aqui para Ve
 - Realizar intensivo **Redação**<br>
 - Realizar intensivo **Lógica para concurso** <br>
 
-**Trilhas**
+**Trilhas de conhecimento**
 
 [Trilha de estudos ‐ Conhecimentos Gerais a todos os cargos](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-%E2%80%90-Trilha-de-estudos-%E2%80%90-Geral) <br>
 [Trilha PF - Agente](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/00-%E2%80%90-Trilha-de-estudos-%E2%80%90-PF) <br>
