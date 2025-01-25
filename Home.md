@@ -7,6 +7,8 @@ Página com links e conteúdos de estudos para concursos públicos.
 
 Lista Concursos geral para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
 Lista de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
+Lista de Concursos de Controles Interno previstos para 2025 [https://blog.grancursosonline.com.br/concursos-2025/#controle) <br>
+Lista de Concursos de Administrativa previstos para 2025 [https://blog.grancursosonline.com.br/concursos-2025/#administrativa) <br>
 
 [[Cargos de Interesse]]
 
