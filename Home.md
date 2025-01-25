@@ -5,15 +5,19 @@ Página com links e conteúdos de estudos para concursos públicos.
 
 **Concursos previstos**
 
-Informações de Concursos previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
-Informações de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
+Lista Concursos geral para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
+Lista de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
 
-[[As vagas abaixo tem em vários estados]] 
+[[Cargos de Interesse]]
 
 Analista de Controles Internos / Auditor de Controle Interno - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
 Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) <br>
 Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
+[[Concursos de Interesse]]
+
+[Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) <br>
+[Auditor de Controle Externo TEC MA](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) <br>
 
 **Trilhas de conhecimento**
 
