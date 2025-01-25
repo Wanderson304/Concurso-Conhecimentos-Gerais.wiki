@@ -8,9 +8,6 @@ Página com links e conteúdos de estudos para concursos públicos.
 Informações de Concursos previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concursos-2020/) <br>
 Informações de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.grancursosonline.com.br/concurso-ti-2020/) <br>
 
-PF - Area Administrativa - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concurso-policia-federal/)<br>
-INSS - Area Administrativa - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concurso-inss/)<br>
-
 [[As vagas abaixo tem em vários estados]] 
 
 CGU OU MPU - Analista de Controles Internos / Auditor de Controle Interno - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
