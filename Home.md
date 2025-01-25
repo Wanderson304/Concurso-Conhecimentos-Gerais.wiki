@@ -10,9 +10,10 @@ Informações de Concursos de TI previstos para 2025 [Veja Aqui!](https://blog.g
 
 [[As vagas abaixo tem em vários estados]] 
 
-CGU OU MPU - Analista de Controles Internos / Auditor de Controle Interno - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
-CEFAZ - SP - Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) <br>
+Analista de Controles Internos / Auditor de Controle Interno - [Clique aqui para ver mais detalhes](https://www.estrategiaconcursos.com.br/blog/concursos-controle/) <br> 
+Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) <br>
 Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
+
 
 **Trilhas de conhecimento**
 
