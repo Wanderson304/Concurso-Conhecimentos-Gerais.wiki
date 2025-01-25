@@ -15,13 +15,6 @@ CGU OU MPU - Analista de Controles Internos / Auditor de Controle Interno - [Cli
 CEFAZ - SP - Auditor Fiscal - [Clique aqui para ver mais detalhes](https://blog.grancursosonline.com.br/concurso-sefaz-sp/) - [[Esse curso tem em vários estados]] <br>
 Analista de Planejamento e Desenvolvimento Organizacional - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
-**Obs:**
-
-- Realizar intensivo **Matemática** <br>
-- Realizar intensivo **Português** <br>
-- Realizar intensivo **Redação**<br>
-- Realizar intensivo **Lógica para concurso** <br>
-
 **Trilhas de conhecimento**
 
 [Trilha de estudos ‐ Conhecimentos Gerais a todos os cargos](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-%E2%80%90-Trilha-de-estudos-%E2%80%90-Geral) <br>
