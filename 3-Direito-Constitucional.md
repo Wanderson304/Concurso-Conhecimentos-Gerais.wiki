@@ -7,3 +7,5 @@
 
 [[Obs]] - Faça simulados dessa matéria
 
+[[Quando terminar o cursos acima você deve fazer essa matéria na apostila]]
+
