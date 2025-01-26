@@ -27,6 +27,6 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 **Trilhas de conhecimento**
 
 [Trilha de estudos ‐ Conhecimentos Gerais a todos os cargos](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-%E2%80%90-Trilha-de-estudos-%E2%80%90-Geral) <br>
-[Trilha PF - Agente](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/00-%E2%80%90-Trilha-de-estudos-%E2%80%90-PF) <br>
+[Trilha PF - Agente Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/00-%E2%80%90-Trilha-de-estudos-%E2%80%90-PF) <br>
 [Trilha TI - Infraestrutura e Administrativa](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki) <br>
 [Trilha Controles Internos e Auditor Fiscal](https://github.com/Wanderson304/Concurso-Controles-Internos-e-Auditor-Fiscal/wiki) <br>
