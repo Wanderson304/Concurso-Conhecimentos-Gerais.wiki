@@ -17,6 +17,8 @@
 
 [[Obs]] - Faça simulados dessa matéria
 
+[[Quando terminar o cursos acima você deve fazer essa matéria na apostila]]
+
 [[O conteúdo abaixo pode ser ignorado]]
 
 [Curso Direito Administrativo](https://www.youtube.com/watch?v=dBlmQW8uvcE&list=PLbQeIXJbBuGIaA2PdmfyjrIUqhZtDVL2E) - Aula 27 - OK <br>
