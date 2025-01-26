@@ -1,6 +1,6 @@
 **Trilha de estudos - PF**
 
-[Informação básica do concurso da PF](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) <br>
+[Informação básica do concurso da PF](https://www.estrategiaconcursos.com.br/blog/concurso-policia-federal/) <br>
 [Ultimo Edital publicado](https://blog-static.infra.grancursosonline.com.br/wp-content/uploads/2019/02/EDTIAL-POL%C3%8DCIA-FEDERAL-AGENTE-ADM-2013.pdf) <br>
 [Apostila PF](https://www.maxieduca.com.br/apostilas/apostila-policia-federal-pf-2024-agente-administrativo?gad_source=1&gclid=CjwKCAiAkc28BhB0EiwAM001TfAvzBNJjAR8earnzbYEVn4sZj3WkCUtnw4aXST4X4hBS7Mq-Bq-ZxoCN_YQAvD_BwE) - [[Comprar]] <br>
 
