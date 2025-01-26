@@ -52,6 +52,28 @@
 
 **Simulados matérias especificas PF**
 
+Obs: Cada matéria tem várias questões, mude de matéria confirme se sentir seguro/a
+
+[Português](https://gabarite.com.br/simulado/?disciplina%5B%5D=Portugu%C3%AAs&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Informática](https://gabarite.com.br/simulado/?disciplina%5B%5D=Inform%C3%A1tica&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Raciocínio Lógico](https://gabarite.com.br/simulado/?disciplina%5B%5D=Racioc%C3%ADnio+L%C3%B3gico&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Atualidades](https://gabarite.com.br/simulado/?disciplina%5B%5D=Atualidades&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+
+[Noções de Direito Administrativo](https://gabarite.com.br/simulado/?disciplina%5B%5D=Direito+Administrativo&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Noções de Direito Constitucional](https://gabarite.com.br/simulado/?disciplina%5B%5D=Direito+Constitucional&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Noções de Administração Pública](https://gabarite.com.br/simulado/?disciplina%5B%5D=Administra%C3%A7%C3%A3o+P%C3%BAblica&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+
+[Noções de Administração Financeira e Orçamentária](https://gabarite.com.br/simulado/?disciplina%5B%5D=Administra%C3%A7%C3%A3o+Financeira+e+Or%C3%A7ament%C3%A1ria&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Noções de Gestão de Pessoas nas Organizações](https://www.qconcursos.com/questoes-de-concursos/disciplinas/administracao-gestao-de-pessoas/questoes) - [[Faça umas 50 questões apenas<br>
+[Noções de Administração de Recursos Materiais](https://gabarite.com.br/simulado/?disciplina%5B%5D=Administra%C3%A7%C3%A3o+de+Materiais&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Noções de Arquivologia](https://gabarite.com.br/simulado/?disciplina%5B%5D=Arquivologia&dificuldade%5B%5D=M%C3%A9dio&ordenar=Mais+populares&resolvida=&filtrar=filtrar) <br>
+[Legislação aplicada à Polícia Federal]() <br>
+
+
+
+
+
+
 
 
 
