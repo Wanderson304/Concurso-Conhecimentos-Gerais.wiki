@@ -6,7 +6,7 @@
 
 **Comum a para área Administrativa**
 
-[Língua Portuguesa](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Portugu%C3%AAs) <br>
+[Língua Portuguesa](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Portugu%C3%AAs) - ... <br>
 [Informática](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki/0-Inform%C3%A1tica-para-concurso---Geral) <br>
 [Raciocínio Lógico](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Matematica---Racioc%C3%ADnio-L%C3%B3gico) <br>
 [Atualidades](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.9-Atualidades) <br>
