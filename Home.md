@@ -42,7 +42,7 @@ _Nível 1 - Palavras Base_
 
 Aprender 3 palavras por dia (Como se fala e como se escreve) <br>
 
-[Frutas 1](https://www.youtube.com/watch?v=8o3WzfWYbII) <br>
+[Frutas 1](https://www.youtube.com/watch?v=8o3WzfWYbII) - ... <br>
 [Frutas 2](https://www.youtube.com/watch?v=2ZnO6eIwzrA&t=19s) <br>
 [Cores 1](https://www.youtube.com/watch?v=f-AuQ_Afg8w) <br>
 [Comidas](https://www.youtube.com/watch?v=Zf3nNd-lqI4) <br>
