@@ -30,3 +30,49 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 [Trilha PF - Agente Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/00-%E2%80%90-Trilha-de-estudos-%E2%80%90-PF) <br>
 [Trilha TI - Infraestrutura e Administrativa](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki) <br>
 [Trilha Controles Internos e Auditor Fiscal](https://github.com/Wanderson304/Concurso-Controles-Internos-e-Auditor-Fiscal/wiki) <br>
+
+**Trilha Inglês para criança**
+
+[Amigo Mumu](https://www.youtube.com/@AmigoMumu) - Base<br> 
+[Inglês para Crianças e Jovens ](https://www.youtube.com/watch?v=xy7Qgyea4Ng&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp) <br>
+
+_Nível 1 - Palavras Base_
+
+Aprender 3 palavras por dia (Como se fala e como se escreve) <br>
+
+[Frutas 1](https://www.youtube.com/watch?v=8o3WzfWYbII) <br>
+[Frutas 2](https://www.youtube.com/watch?v=2ZnO6eIwzrA&t=19s) <br>
+[Cores 1](https://www.youtube.com/watch?v=f-AuQ_Afg8w) <br>
+[Comidas](https://www.youtube.com/watch?v=Zf3nNd-lqI4) <br>
+[Vegetais](https://www.youtube.com/watch?v=SKV-qgnRNtA) <br>
+[Números 1](https://www.youtube.com/watch?v=W1yjwhUublk&t=1s) <br>
+[Números 2](https://www.youtube.com/watch?v=wmwh1vliYdc) <br>
+[PlayLIst de plavras - I](https://www.youtube.com/watch?v=AJeitT6lSVM&list=PLCGdp_3r7zmPOrpt33T5jWYORzxNzSpfY) <br>
+
+_Nível 2 - Palavras Base_
+
+[Números 3](https://www.youtube.com/watch?v=UYnA7W0vHeQ) <br>
+[Saudações 1](https://www.youtube.com/watch?v=DGvhHCn72E0) <br>
+[Roupas 1](https://www.youtube.com/watch?v=HoQRwEiGdd4) <br>
+[Alfabeto](https://www.youtube.com/watch?v=sUXR0mkfwiY) <br>
+[Animais](https://www.youtube.com/watch?v=qc2-lUoUJM0) <br>
+[Inglês cantando - Palvras](https://www.youtube.com/watch?v=WFlOazB0JJ8&list=PLsYWlp708m90oYz-TeOHEQjYCoFWvjMOA&index=15) <br>
+[PlayLIst de plavras - II](https://www.youtube.com/watch?v=aM1bctVM_K8&list=PLCGdp_3r7zmOklueEqe_PO_9ML9mGJBm2) <br>
+
+_Nível 4 - Frases Base_
+
+Aprender 2 frases por dia (Como se fala e como se escreve) <br>
+
+[Frases básicas I](https://www.youtube.com/watch?v=xy7Qgyea4Ng&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=1) <br>
+[Frases básicas 2](https://www.youtube.com/watch?v=O1n9JwQJVI8&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=2) <br>
+[Frases básicas 3](https://www.youtube.com/watch?v=FqyOBKeM178&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=3) <br>
+[Frases básicas 4](https://www.youtube.com/watch?v=gz10rT9lwNs&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=4) <br>
+[Frases básicas 5](https://www.youtube.com/watch?v=TusM9tLbLOE&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=5) <br>
+[Frases básicas 6](https://www.youtube.com/watch?v=f1Zl2AAxZVc&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=6) <br>
+[Frases básicas 7](https://www.youtube.com/watch?v=l7rEMACG838&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=7) <br>
+[Frases básicas 8](https://www.youtube.com/watch?v=PgzmnL5kP2Y&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=8) <br>
+[Frases básicas 9](https://www.youtube.com/watch?v=SOx0h5dnH8w&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=9) <br>
+[Frases básicas 8](https://www.youtube.com/watch?v=6WIU9m6dDaM&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=10) <br>
+
+
+
