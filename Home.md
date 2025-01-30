@@ -63,6 +63,7 @@ _Nível 4 - Frases Base_
 
 Aprender 2 frases por dia (Como se fala e como se escreve) <br>
 
+[Frases em inglês - I](https://www.youtube.com/watch?v=-W1SF5TVU0Y&list=PLTHbWDew5GF2Ync6Mx6nitVjWMde5BKR1) <br>
 [Frases básicas I](https://www.youtube.com/watch?v=xy7Qgyea4Ng&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=1) <br>
 [Frases básicas 2](https://www.youtube.com/watch?v=O1n9JwQJVI8&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=2) <br>
 [Frases básicas 3](https://www.youtube.com/watch?v=FqyOBKeM178&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=3) <br>
@@ -73,6 +74,31 @@ Aprender 2 frases por dia (Como se fala e como se escreve) <br>
 [Frases básicas 8](https://www.youtube.com/watch?v=PgzmnL5kP2Y&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=8) <br>
 [Frases básicas 9](https://www.youtube.com/watch?v=SOx0h5dnH8w&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=9) <br>
 [Frases básicas 8](https://www.youtube.com/watch?v=6WIU9m6dDaM&list=PLTHbWDew5GF3U49vqwMu4D9gN5EOyI9Pp&index=10) <br>
+[Frases básicas 9](https://www.youtube.com/watch?v=lHqxdslxUWc&list=PLTHbWDew5GF1CaYgd-CSWdYMohMPotRz9) <br>
+
+[PlayLIst - Frases I](https://www.youtube.com/watch?v=ud298k2jYxs&list=PLTHbWDew5GF20wzL3IJ0zPiSKdmaF5KQI) <br>
+[PlayLIst - Frases II](https://www.youtube.com/watch?v=sYFTlr_NToA&list=PLTHbWDew5GF3Dc91dPcQpfXZ66RUjtXkU) <br>
+[Perguntas e Respostas](https://www.youtube.com/watch?v=-3w5vb9vpx8&list=PLTHbWDew5GF1TCdHYhvn7FeaqJtxr5QYe) <br>
+
+_Nível 5 - Histórias_
+
+[Playlist I - Historias](https://www.youtube.com/watch?v=QOuKqMpc8x8&list=PLTHbWDew5GF3104VoUM9U2A2KzGShEwxr) <br>
+
+_Nível 6 - Expressões_
+
+[PlayList I](https://www.youtube.com/watch?v=X2Tu1Ndwv0s&list=PLTHbWDew5GF0xlWk65irkqj21Yq8SiXdr) <br>
+
+_Nível 7 - Conversação_
+
+[playList I - conversação](https://www.youtube.com/watch?v=CjoDqrznZ3w&list=PLTHbWDew5GF0QsJXbf6FwUJI959QzaR9R) <br>
+[PlayList II - conversação](https://www.youtube.com/watch?v=8irSFvoyLHQ&list=PL1f2HGtlAYvHJwOVtT8cyh2sjyVn3t_Oq&index=1) <br>
+[playList III - conversação](https://www.youtube.com/watch?v=GB9s59g3W-E&list=PLTHbWDew5GF2vNDihVkQiOpunSvCG9jR6) <br>
+[playList IV - conversação]](https://www.youtube.com/watch?v=dtNF96vVmKY&list=PLTHbWDew5GF2es8-dJbEmraLev_y7jPUN) <br>
+[playList V - conversação]](https://www.youtube.com/watch?v=anFPnRQJtlA&list=PLTHbWDew5GF0IlkWt_6TRWjA6fnH2-MYG) <br>
+
+
+
+
 
 
 
