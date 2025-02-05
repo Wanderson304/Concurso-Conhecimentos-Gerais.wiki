@@ -17,8 +17,11 @@ Analista de Controles Internos [Clique aqui para ver mais detalhes](https://www.
 Auditor Fiscal - [Clique aqui para ver mais detalhes](https://www.tecconcursos.com.br/blog/noticias/concursos-fiscais-2025/) <br>
 Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
+[[obs:]] - Os cursos TCU e SEFAZ são cursos que ocorre nos 27 estados
+
 [[Concursos de Interesse]]
 
+[Auditor Fiscal da SEFAZ]]() <br>
 [Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) - Nacional<br>
 [Técnicos Estaduais de Controle Externo](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) - Maranhão<br>
 [Analista em Tecnologia da Informação e Comunicação](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhão<br>
@@ -30,11 +33,4 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 [Trilha PF - Agente Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/00-%E2%80%90-Trilha-de-estudos-%E2%80%90-PF) <br>
 [Trilha TI - Infraestrutura e Administrativa](https://github.com/Wanderson304/Concurso-Conhecimentos-Infomatica/wiki) <br>
 [Trilha Controles Internos, Externo e Auditor Fiscal](https://github.com/Wanderson304/Concurso-Controles-Internos-e-Auditor-Fiscal/wiki) <br>
-
-
-
-
-
-
-
 
