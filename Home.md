@@ -21,11 +21,11 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 
 [[Concursos de Interesse]]
 
-[Auditor Fiscal da SEFAZ]]() <br>
+[Auditor Fiscal da SEFAZ](???) <br>
 [Agente Administrativo PF](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) - Nacional<br>
 [Técnicos Estaduais de Controle Externo](https://www.estrategiaconcursos.com.br/blog/concurso-tce-ma/) - Maranhão<br>
 [Analista em Tecnologia da Informação e Comunicação](https://blog.grancursosonline.com.br/concurso-sepog-ro/) - Maranhão<br>
-[Especialista em Gestão Pública](https://blog.grancursosonline.com.br/concurso-seplan-ma/) - Maranhão (Neilane) <br>
+[Especialista em Gestão Pública](https://blog.grancursosonline.com.br/concurso-seplan-ma/) - [[Maranhão (Neilane) ]]<br>
 
 **Trilhas de conhecimento**
 
