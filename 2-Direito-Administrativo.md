@@ -14,6 +14,7 @@
 [CORREÇÃO SIMULADO TSE - DIREITO ADMINISTRATIVO](https://www.youtube.com/watch?v=ywsy3NKxa6o) <br>
 [DIREITO ADMINISTRATIVO - Correção 2° Simulado TSE](https://www.youtube.com/watch?v=zkakTsNrOko) <br>
 [DIREITO ADMINISTRATIVO - REVISÃO GERAL - TSE (Correção 3° Simulado)](https://www.youtube.com/watch?v=JlHm5XdN3eU) <br>
+[Direito Administrativo para Concursos DO ZERO – Prof. Herbert Almeida](https://www.youtube.com/watch?v=53pQJERXK78&t=21s) <br>
 
 [[Obs]] - Faça simulados dessa matéria
 
