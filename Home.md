@@ -36,5 +36,5 @@ Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui pa
 
 **Fluxo de estudo**
 
-Siga em paralelo a trilha **Conhecimentos Gerais a todos os cargos** e <br>
-a **Trilha Auditor Fiscal da Receita Federal e Analista de Controles**
+Siga em paralelo a trilha **_Conhecimentos Gerais a todos os cargos_** e <br>
+a **_Trilha Auditor Fiscal da Receita Federal e Analista de Controles_**
