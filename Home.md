@@ -17,7 +17,7 @@ Analista de Controles Internos [Clique aqui para ver mais detalhes](https://www.
 Auditor Fiscal - [Clique aqui para ver mais detalhes](https://www.tecconcursos.com.br/blog/noticias/concursos-fiscais-2025/) <br>
 Analista de Planejamento e Desenvolvimento Organizacional - TI - [Clique Aqui para Ver detalhes](https://capital.sp.gov.br/w/prefeitura-abre-concursos-p%C3%BAblicos-nas-%C3%A1reas-de-controle-interno-e-tecnologia%C2%A0) <br>
 
-[[obs:]] - Os cursos TCU e SEFAZ são cursos que ocorre nos 27 estados
+[[obs:]] - Os os concursos TCU e SEFAZ são cursos que ocorrem nos 27 estados
 
 [[Concursos de Interesse]]
 
