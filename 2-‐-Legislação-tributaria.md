@@ -1,5 +1,7 @@
 **Legislação tributaria**
 
+Associado a [Gestão de Contabilidade/Legislação tributaria](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Legisla%C3%A7%C3%A3o-tributaria) <br>
+
 _**Geral**_
 
 [LEGISLAÇÃO TRIBUTÁRIA | Profª. Lílian Souza](https://www.youtube.com/watch?v=_wfFgO8XwGI) <br>
