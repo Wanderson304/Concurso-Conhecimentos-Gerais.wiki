@@ -11,9 +11,9 @@
 [Raciocínio Lógico](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/0.0-Matematica---Racioc%C3%ADnio-L%C3%B3gico) <br>
 [Atualidades](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.9-Atualidades) <br>
 
-[Noções de Direito Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Administrativo) <br>
-[Noções de Direito Constitucional](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/3-Direito-Constitucional) <br>
-[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) <br>
+[Noções de Direito Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Administrativo) - OK<br>
+[Noções de Direito Constitucional](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/3-Direito-Constitucional) - OK <br>
+[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) - ... <br>
 
 **Trilha concurso PF**
 
