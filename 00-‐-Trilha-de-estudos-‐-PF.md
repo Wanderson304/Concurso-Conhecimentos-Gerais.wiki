@@ -13,16 +13,12 @@
 
 [Noções de Direito Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Administrativo) - OK<br>
 [Noções de Direito Constitucional](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/3-Direito-Constitucional) - OK <br>
-[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) - ... <br>
-
-**Trilha concurso PF**
-
-[Trilha concurso PF - Maratona](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) - Comprar curso<br>
+[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) - OK#  <br>
 
 **Especifico concurso PF**
 
-[Noções de Administração Financeira e Orçamentária](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.5-Administra%C3%A7%C3%A3o-Financeira-e-Or%C3%A7ament%C3%A1ria) <br>
-[Noções de Gestão de Pessoas nas Organizações](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-Gest%C3%A3o-de-Pessoas) <br>
+[Noções de Administração Financeira e Orçamentária](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.5-Administra%C3%A7%C3%A3o-Financeira-e-Or%C3%A7ament%C3%A1ria) - OK<br>
+[Noções de Gestão de Pessoas nas Organizações](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-Gest%C3%A3o-de-Pessoas) - ... <br>
 [Noções de Administração de Recursos Materiais](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.3-Administra%C3%A7%C3%A3o-de-Recursos-Materiais) <br>
 [Noções de Arquivologia](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-No%C3%A7%C3%B5es-de-Arquivologia) <br>
 [Legislação aplicada à Polícia Federal](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.2-Legisla%C3%A7%C3%A3o-aplicada-%C3%A0-Pol%C3%ADcia-Federal) <br>
@@ -32,6 +28,10 @@
 [Simulado Completo Concurso da Polícia Federal](https://www.youtube.com/watch?v=yD26pWI1y64) <br>
 [Simulado Especial Polícia Federal – Agente Administrativo - Pré-Edital - Correção](https://www.youtube.com/watch?v=VJCO_S7TH54) <br>
 [Simulado Especial Polícia Federal – Agente Administrativo - Pré-Edital 2](https://www.youtube.com/watch?v=bvNUwA8aPIk) <br>
+
+**Trilha concurso PF**
+
+[Trilha concurso PF - Maratona](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) - Comprar curso<br>
 
 [1º Simulado Especial PC DF - Agente Administrativo - Pós-Edital - Correção](https://www.youtube.com/watch?v=hMCqQSYV55w) <br>
 [2º Simulado Especial Polícia Federal – Agente Administrativo – Pré-Edital – Correção](https://www.youtube.com/watch?v=sgYM5ePbxAI) <br>
