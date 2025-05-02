@@ -13,7 +13,7 @@
 
 [Noções de Direito Administrativo](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/2-Direito-Administrativo) - OK<br>
 [Noções de Direito Constitucional](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/3-Direito-Constitucional) - OK <br>
-[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) - OK#  <br>
+[Noções de Administração Pública](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.4-Administra%C3%A7%C3%A3o-P%C3%BAblica) - OK  <br>
 
 **Especifico concurso PF**
 
