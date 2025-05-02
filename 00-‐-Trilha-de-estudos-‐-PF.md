@@ -18,9 +18,9 @@
 **Especifico concurso PF**
 
 [Noções de Administração Financeira e Orçamentária](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.5-Administra%C3%A7%C3%A3o-Financeira-e-Or%C3%A7ament%C3%A1ria) - OK<br>
-[Noções de Gestão de Pessoas nas Organizações](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-Gest%C3%A3o-de-Pessoas) - ... <br>
-[Noções de Administração de Recursos Materiais](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.3-Administra%C3%A7%C3%A3o-de-Recursos-Materiais) <br>
-[Noções de Arquivologia](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-No%C3%A7%C3%B5es-de-Arquivologia) <br>
+[Noções de Gestão de Pessoas nas Organizações](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-Gest%C3%A3o-de-Pessoas) - OK <br>
+[Noções de Administração de Recursos Materiais](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.3-Administra%C3%A7%C3%A3o-de-Recursos-Materiais) - OK<br>
+[Noções de Arquivologia](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.8-No%C3%A7%C3%B5es-de-Arquivologia) - ... <br>
 [Legislação aplicada à Polícia Federal](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.2-Legisla%C3%A7%C3%A3o-aplicada-%C3%A0-Pol%C3%ADcia-Federal) <br>
 
 **Simulados geral PF - Parte I**
