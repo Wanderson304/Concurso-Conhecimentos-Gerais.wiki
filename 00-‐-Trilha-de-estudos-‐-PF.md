@@ -77,3 +77,7 @@ Obs: Cada matéria tem várias questões, mude de matéria confirme se sentir se
 [Caderno mapeado e Ilustrativo Agente Administrativo - PF](https://cm.cadernomapeado.com.br/produto/legislacao-mapeada-prf-adm/) - [[Comprar]]<br>
 [Caderno resumido e Ilustrativo - conhecimento espeficos - Agente Administrativo - PF](https://www.instagram.com/pf_adm24?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D) - [[MUito bom]] <br>
 [Mapa de Questões Online - Polícia Federal - Agente Administrativo - 11 Mil Questões](https://www.editorasolucao.com.br/mapa-de-questoes/mapa-questoes-policia-federal-agente-administrativo) <br>
+
+**Formação especifica**
+
+[Agente Administrativo da Polícia Federal](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) <br>
