@@ -80,4 +80,5 @@ Obs: Cada matéria tem várias questões, mude de matéria confirme se sentir se
 
 **Formação especifica**
 
-[Agente Administrativo da Polícia Federal](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) <br>
+[Formação Agente Administrativo da Polícia Federal](https://www.focusconcursos.com.br/cursos/agente-administrativo-policia-federal-5) <br>
+[Formação Informática para Concursos](https://www.focusconcursos.com.br/cursos/informatica-curso-completo-para-concursos-katia-quadros?utm_source=Google&utm_medium=&utm_content=&utm_campaign=&utm_term=google&src=google&gad_source=1&gad_campaignid=22440455679&gbraid=0AAAAADqob4lN8tSyg2KTlPZ2-VRss7UG_&gclid=Cj0KCQjw64jDBhDXARIsABkk8J6wW17zrJ3CJInSDahUff5bGaMrgRTAJYCFAVvCyxHemHXECwSo0_EaAthoEALw_wcB) <br>
